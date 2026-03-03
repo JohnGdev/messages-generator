@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gerador de Texto para Promoções</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Audiowide&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-cyberpunk.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 class="typewriter">Gerador de Texto para Promoções</h1><br><br>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+            <a href="#privacidade">Política de Privacidade</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Monte sua Copy de Oferta</h2>
+        <p>Preencha as informações abaixo para gerar uma copy pronta para WhatsApp.</p>
+
+        <label for="title">Título do produto</label>
+        <input type="text" id="title" placeholder="Ex: Tênis Adidas XYZ 2025" />
+
+        <label for="subtitle">Subtítulo (opcional)</label>
+        <input type="text" id="subtitle" placeholder="Ex: Super leve e confortável" />
+
+        <label for="oldPrice">Preço antigo</label>
+        <input type="text" id="oldPrice" placeholder="Ex: 549,90" />
+
+        <label for="newPrice">Preço atual</label>
+        <input type="text" id="newPrice" placeholder="Ex: 287,00" />
+
+        <label for="coupon">Cupom (opcional)</label>
+        <input type="text" id="coupon" placeholder="Ex: TENIS123" />
+
+        <label for="link">Link de compra</label>
+        <input type="text" id="link" placeholder="Ex: https://loja.com/produto" />
+
+        <button onclick="generateText()">Gerar Texto</button>
+
+        <textarea id="result" readonly></textarea>
+        <button onclick="copyText()">📋 Copiar Texto</button>
+
+        <!-- Simulação de Bloco de Anúncio -->
+        <div class="ad">
+            [Bloco de Anúncio Google AdSense]
+        </div>
+
+        <!-- Sobre -->
+        <section id="sobre">
+            <h2>Sobre</h2>
+            <p>Este site foi criado para ajudar afiliados e empreendedores a criarem textos promocionais prontos para
+                WhatsApp.</p>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Envie suas dúvidas ou sugestões para <strong>contato@seudominio.com</strong>.</p>
+        </section>
+
+        <!-- Política de Privacidade -->
+        <section id="privacidade">
+            <h2>Política de Privacidade</h2>
+            <p>Não coletamos dados pessoais. Os anúncios exibidos podem usar cookies do Google AdSense.</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 - Todos os direitos reservados.</p>
+        <p>
+            <a href="#sobre">Sobre</a> |
+            <a href="#contato">Contato</a> |
+            <a href="#privacidade">Política de Privacidade</a>
+        </p>
+    </footer>
+
+    <canvas id="cyberpunk-bg"></canvas>
+    <script src="script-cyberpunk.js"></script>
+
+</body>
+
+</html>
